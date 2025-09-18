@@ -13,11 +13,55 @@ $jadwal = [
     <meta charset="UTF-8">
     <title>Jadwal & Harga Tiket</title>
     <style>
-        body { font-family: Arial; background:#f5f5f5; text-align:center; margin:0; padding:0; }
-        h2 { color:#ff4d4d; margin-top:30px; }
-        ul { list-style:none; padding:0; }
-        li { background:#fff; margin:10px auto; padding:15px; width:350px; border-radius:10px; box-shadow:0 4px 6px rgba(0,0,0,0.1); }
-        a { display:inline-block; margin-top:20px; text-decoration:none; color:#ff4d4d; font-weight:bold; }
+        body { 
+            font-family: Arial; 
+            background: url("bg_jadwal.jpg") no-repeat center center fixed; 
+            background-size: cover;
+            text-align: center; 
+            margin: 0; 
+            padding: 0; 
+            color: white; /* teks default putih */
+        }
+
+        h2 { 
+            color: white; 
+            margin-top: 30px; 
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7); 
+        }
+
+        ul { 
+            list-style: none; 
+            padding: 0; 
+        }
+
+        li { 
+            background: rgba(255,255,255,0.85); /* putih transparan */
+            color: black; 
+            margin: 10px auto; 
+            padding: 15px; 
+            width: 350px; 
+            border-radius: 10px; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2); 
+            font-weight: bold;
+        }
+
+        a { 
+            display: inline-block; 
+            margin-top: 20px; 
+            text-decoration: none; 
+            background: white; 
+            color: black; 
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: bold; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2); 
+            transition: 0.3s;
+        }
+
+        a:hover { 
+            background: #f0f0f0; 
+            transform: translateY(-3px);
+        }
     </style>
 </head>
 <body>

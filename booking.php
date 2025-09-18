@@ -23,14 +23,80 @@ if(isset($_POST['submit'])){
     <meta charset="UTF-8">
     <title>Booking Tiket</title>
     <style>
-        body { font-family: Arial; background:#f5f5f5; text-align:center; margin:0; padding:0; }
-        h2 { color:#ff4d4d; margin-top:30px; }
-        form { background:#fff; display:inline-block; padding:20px; margin-top:20px; border-radius:10px; box-shadow:0 4px 6px rgba(0,0,0,0.1); }
-        input, select { padding:10px; margin:10px 0; width:200px; }
-        input[type=submit] { background:#ff4d4d; color:white; border:none; cursor:pointer; width:auto; }
-        input[type=submit]:hover { background:#e60000; }
-        p { color:green; font-weight:bold; }
-        a { display:inline-block; margin-top:20px; text-decoration:none; color:#ff4d4d; font-weight:bold; }
+        body { 
+            font-family: Arial; 
+            background: url("bg_booking.jpg") no-repeat center center fixed; 
+            background-size: cover;
+            text-align:center; 
+            margin:0; 
+            padding:0; 
+            color:white; 
+        }
+
+        h2 { 
+            color:white; 
+            margin-top:30px; 
+            text-shadow:1px 1px 3px rgba(0,0,0,0.7); 
+        }
+
+        form { 
+            background: rgba(255,255,255,0.9); 
+            color:black;
+            display:inline-block; 
+            padding:20px; 
+            margin-top:20px; 
+            border-radius:10px; 
+            box-shadow:0 4px 6px rgba(0,0,0,0.2); 
+        }
+
+        input, select { 
+            padding:10px; 
+            margin:10px 0; 
+            width:200px; 
+            border-radius:5px;
+            border:1px solid #ccc;
+        }
+
+        input[type=submit] { 
+            background:white; 
+            color:black; 
+            border:none; 
+            cursor:pointer; 
+            width:auto; 
+            font-weight:bold;
+            box-shadow:0 4px 6px rgba(0,0,0,0.2);
+            transition:0.3s;
+        }
+
+        input[type=submit]:hover { 
+            background:#f0f0f0; 
+            transform:translateY(-3px);
+        }
+
+        p { 
+            font-weight:bold; 
+            text-align:center; 
+            margin-top:20px;
+            text-shadow:1px 1px 3px rgba(0,0,0,0.8);
+        }
+
+        a { 
+            display:inline-block; 
+            margin-top:20px; 
+            text-decoration:none; 
+            background:white; 
+            color:black; 
+            padding:10px 20px;
+            border-radius:8px;
+            font-weight:bold;
+            box-shadow:0 4px 6px rgba(0,0,0,0.2);
+            transition:0.3s;
+        }
+
+        a:hover { 
+            background:#f0f0f0; 
+            transform:translateY(-3px);
+        }
     </style>
 </head>
 <body>
@@ -56,7 +122,9 @@ if(isset($_POST['submit'])){
     <input type="submit" name="submit" value="Booking">
 </form>
 
-<a href="index.php">Kembali ke Menu</a>
+<div style="text-align:center;">
+    <a href="index.php">Kembali ke Menu</a>
+</div>
 
 </body>
 </html>
